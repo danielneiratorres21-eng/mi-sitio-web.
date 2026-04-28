@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internet vs Web</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos3.css">
+</head>
+<body>
+
+<header>
+    <div class="badge">INFORMÁTICA · CONCEPTOS BÁSICOS</div>
+    <h1>🌐 Internet vs. Web</h1>
+    <p>¿Son lo mismo? ¡No! Descubre la diferencia entre estos dos conceptos fundamentales.</p>
+    <!-- IMAGEN CLAVE 1: Hero visual del header -->
+    <div class="header-img-wrap">
+        <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Internet_map_1024.jpg/960px-Internet_map_1024.jpg"
+            alt="Mapa visual de Internet — red global de conexiones"
+            class="header-img"
+        >
+        <p class="img-caption">Visualización real de los nodos y conexiones que forman Internet</p>
+    </div>
+</header>
+
+<main>
+
+    <!-- Intro -->
+    <div class="contenido">
+        <h2>📌 ¿Por qué confundimos estos términos?</h2>
+        <p>Muchas personas usan "Internet" y "Web" como sinónimos, pero son cosas distintas. La Web es solo <strong>uno de los muchos servicios</strong> que viajan a través de Internet. Entender la diferencia es el primer paso para comprender cómo funciona la tecnología que usamos todos los días.</p>
+    </div>
+
+    <!-- Cards comparación + imágenes -->
+    <div class="grid-comparacion">
+        <div class="card-internet">
+            <!-- IMAGEN CLAVE 2: Infraestructura física de Internet -->
+            <img
+                src="https://img.redestelecom.es/wp-content/uploads/2025/02/28120350/Grosor-cable-submarino-1-1890x1080.jpg"
+                alt="Cable submarino transatlántico — infraestructura física de Internet"
+                class="card-img"
+            >
+            <h3>🔌 El Internet</h3>
+            <ul>
+                <li>Red física global de computadoras</li>
+                <li>Cables, routers, servidores y satélites</li>
+                <li>Nació en los años 60 (ARPANET)</li>
+                <li>Transporta <em>cualquier tipo</em> de datos</li>
+                <li>Es la <strong>infraestructura</strong></li>
+            </ul>
+        </div>
+        <div class="card-web">
+            <!-- IMAGEN CLAVE 3: Tim Berners-Lee / WWW -->
+            <img
+                src="https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2019/11/20/15742455367069.jpg"
+                alt="Tim Berners-Lee, inventor de la World Wide Web"
+                class="card-img"
+            >
+            <h3>🕸️ La Web (WWW)</h3>
+            <ul>
+                <li>Sistema de documentos e hipervínculos</li>
+                <li>Usa el protocolo HTTP/HTTPS</li>
+                <li>Creada por Tim Berners-Lee en 1991</li>
+                <li>Se accede con un <em>navegador</em></li>
+                <li>Es un <strong>servicio</strong> sobre Internet</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Diagrama -->
+    <div class="diagrama">
+        <h2>▸ INTERNET contiene a la WEB</h2>
+        <div class="rings">
+            <div class="ring ring-internet">
+                <div class="ring-label">INTERNET</div>
+            </div>
+            <div class="ring ring-web">
+                <div class="ring-label">WEB</div>
+                <span>(WWW)</span>
+            </div>
+        </div>
+        <p style="font-size:.85rem; opacity:.7; font-family:'Space Mono',monospace;">Otros servicios que también viajan por Internet:</p>
+        <div class="servicios-list">
+            <span class="chip web">Web (HTTP)</span>
+            <span class="chip">Email (SMTP)</span>
+            <span class="chip">FTP</span>
+            <span class="chip">VoIP / Llamadas</span>
+            <span class="chip">Streaming</span>
+            <span class="chip">SSH</span>
+            <span class="chip">Torrents (P2P)</span>
+        </div>
+    </div>
+
+    <!-- IMAGEN CLAVE 4: ARPANET histórica -->
+    <div class="contenido">
+        <h2>🕰️ Un poco de historia</h2>
+        <figure class="figure-historia">
+            <img
+                src="https://upload.wikimedia.org/wikipedia/commons/b/bf/Arpanet_logical_map%2C_march_1977.png"
+                alt="Mapa lógico de ARPANET en 1977 — origen del Internet moderno"
+                class="img-historia"
+            >
+            <figcaption>Mapa lógico de ARPANET (1977), la red precursora del Internet moderno. Solo unos pocos nodos universitarios y gubernamentales estaban conectados.</figcaption>
+        </figure>
+        <p>Lo que hoy llamamos "Internet" empezó como ARPANET, un proyecto militar-académico de EE. UU. en 1969. La <strong>Web</strong>, en cambio, fue inventada mucho después, en 1991, por Tim Berners-Lee en el CERN (Suiza) para facilitar el intercambio de documentos científicos.</p>
+    </div>
+
+    <!-- Tabla -->
+    <div class="contenido verde">
+        <h2>📊 Tabla comparativa</h2>
+    </div>
+    <div class="tabla-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Característica</th>
+                    <th>🔌 Internet</th>
+                    <th>🕸️ Web (WWW)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>¿Qué es?</td><td>Red de redes físicas</td><td>Servicio de páginas y documentos</td></tr>
+                <tr><td>Año de origen</td><td>~1969 (ARPANET)</td><td>1991 (Tim Berners-Lee)</td></tr>
+                <tr><td>Protocolo principal</td><td>TCP/IP</td><td>HTTP / HTTPS</td></tr>
+                <tr><td>Herramienta de acceso</td><td>Cualquier dispositivo en red</td><td>Navegador web</td></tr>
+                <tr><td>Contenido</td><td>Todo tipo de datos</td><td>Páginas HTML, imágenes, videos</td></tr>
+                <tr><td>¿Puede existir sin el otro?</td><td>Sí (sin la Web)</td><td>No (necesita Internet)</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Características CSS -->
+    <div class="contenido">
+        <h2>✅ Características de CSS usadas en esta página</h2>
+        <ul>
+            <li>Separación de contenido y presentación</li>
+            <li>Reutilización de estilos mediante clases</li>
+            <li>Diseño responsivo con grid y media queries</li>
+            <li>Jerarquía y especificidad de selectores</li>
+            <li>Variables CSS para colores consistentes</li>
+            <li>Animaciones con <code>@keyframes</code></li>
+        </ul>
+    </div>
+
+    <!-- Formulario -->
+    <div class="formulario">
+        <h2>💬 ¿Tienes alguna pregunta?</h2>
+        <form action="#" method="post">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
+
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email" placeholder="correo@ejemplo.com" required>
+
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu pregunta o comentario..." required></textarea>
+
+            <button type="submit">Enviar mensaje</button>
+        </form>
+    </div>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 <span>Daniel Neira Torres</span> · Internet vs. Web</p>
+</footer>
+
+</body>
+</html>
